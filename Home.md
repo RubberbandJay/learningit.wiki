@@ -6,6 +6,8 @@
 
 - first
 - second
-- third
+- third  
+
+now try to type some code `Hello world`
 
 
